@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.tela {
+    width: 100%;
+    min-height: 1024px;
+    display: flex;
+    flex-direction: column;
+}
+
+.tela-1 {
+    background-color: #ffffff;
+    padding: 27px 42px;
+    gap: 38px;
+}
+
+.tela-1 .cabecalho {
+    width: 100%;
+    height: 89px;
+    background-color: #227a14;
+}
+
+.conteudo-1 {
+    width: 100%;
+    display: flex;
+    gap: 42px;
+}
+
+.bloco-principal {
+    flex: 1;
+    height: 739px;
+    background-color: #430087;
+}
+
+.bloco-lateral {
+    width: 37%;
+    height: 739px;
+    background-color: #3d0476;
+}
+
+
+.tela-2 {
+    background-color: #ffffff;
+    padding: 27px 78px 21px;
+    gap: 38px;
+}
+
+.tela-2 .cabecalho {
+    width: 100%;
+    height: 89px;
+    background-color: #43a3d9;
+}
+
+.conteudo-2 {
+    width: 100%;
+    height: 739px;
+
+    display: flex;
+    gap: 29px;
+}
+
+.menu-lateral {
+    width: 195px;
+    background-color: #d25c5c;
+}
+
+.conteudo-principal {
+    flex: 1;
+    background-color: #3b0f0f;
+}
+
+.tela-2 .rodape {
+    width: 100%;
+    height: 83px;
+    background-color: #43a3d9;
+}
+
+.tela-3 {
+    background-color: #475644;
+    padding: 27px 42px;
+    gap: 55px;
+}
+
+.tela-3 .cabecalho {
+    width: 100%;
+    height: 89px;
+    background-color: #8982ff;
+}
+
+.conteudo-3 {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.bloco-central {
+    width: 795px;
+    height: 739px;
+    background-color: #8982ff;
+}
+
+.tela-4 {
+    background-color: #47883d;
+    padding: 27px 42px 25px;
+    gap: 20px;
+}
+
+.tela-4 .cabecalho {
+    width: 100%;
+    height: 89px;
+    background-color: #16133a;
+}
+
+.conteudo-4 {
+    flex: 1;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.tela-4 .coluna {
+    width: 108px;
+    background-color: #16133a;
+}
+
+.tela-4 .rodape {
+    width: 100%;
+    height: 89px;
+    background-color: #16133a;
+}
+
+.tela-5 {
+    background-color: #47883d;
+    padding: 48px 53px;
+}
+
+.caixa-externa {
+    width: 100%;
+    height: 904px;
+
+    background-color: #16133a;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caixa-interna {
+    width: 86.5%;
+    height: 82.7%;
+
+    background-color: #3d0476;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.faixa-superior {
+    flex: 1;
+}
+
+.faixa-central {
+    width: 100%;
+    height: 89px;
+    background-color: #227a14;
+}
+
+.faixa-inferior {
+    flex: 1;
+}
+
+@media (max-width: 900px) {
+
+    .tela {
+        min-height: 100vh;
+    }
+
+    .conteudo-1 {
+        flex-direction: column;
+    }
+
+    .bloco-principal,
+    .bloco-lateral {
+        width: 100%;
+    }
+
+    .conteudo-2 {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .menu-lateral {
+        width: 100%;
+        height: 150px;
+    }
+
+    .conteudo-principal {
+        min-height: 500px;
+    }
+
+    .bloco-central {
+        width: 100%;
+    }
+
+    .conteudo-4 {
+        gap: 20px;
+    }
+
+    .tela-4 .coluna {
+        flex: 1;
+    }
+
+    .caixa-externa {
+        height: 80vh;
+    }
+
+    .caixa-interna {
+        width: 90%;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .tela {
+        padding: 20px;
+    }
+
+    .tela-1,
+    .tela-2,
+    .tela-3,
+    .tela-4 {
+        gap: 25px;
+    }
+
+    .cabecalho {
+        height: 70px !important;
+    }
+
+    .tela-4 .coluna {
+        width: 70px;
+    }
+
+    .tela-4 .rodape {
+        height: 70px;
+    }
+
+    .faixa-central {
+        height: 70px;
+    }
+}
